@@ -1,0 +1,71 @@
+{
+  "request": "SO-14",
+  "customer": "F19",
+  "deadline": "2026-12-03T17:00:00+08:00",
+  "stations": [
+    {
+      "id": "D1",
+      "units": 18,
+      "grade": "P1",
+      "use": "gel"
+    },
+    {
+      "id": "D2",
+      "units": 12,
+      "grade": "P1",
+      "use": "gel"
+    },
+    {
+      "id": "P8",
+      "units": 5,
+      "grade": "P1",
+      "use": "viscosity"
+    }
+  ],
+  "same_fill_groups": [
+    [
+      "D1",
+      "D2"
+    ]
+  ],
+  "combine_allowed": [
+    [
+      "D1",
+      "D2"
+    ]
+  ],
+  "signed_substitutions": [
+    {
+      "id": "U7",
+      "stations": [
+        "D1"
+      ],
+      "from": "P1",
+      "to": "P2",
+      "use": "gel",
+      "accepted_at": "2026-12-03T09:05:00+08:00"
+    },
+    {
+      "id": "U8",
+      "stations": [
+        "D1",
+        "D2"
+      ],
+      "from": "P1",
+      "to": "P2",
+      "use": "gel",
+      "accepted_at": "2026-12-03T11:02:00+08:00"
+    }
+  ],
+  "resend_approval": {
+    "id": "U12",
+    "stations": [
+      "D1",
+      "D2"
+    ],
+    "accepted_at": "2026-12-03T11:14:00+08:00",
+    "replace_picked": [
+      "QA410"
+    ]
+  }
+}

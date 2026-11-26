@@ -1,0 +1,22 @@
+[
+  {
+    "receipt": "QA410",
+    "carrier": "CT-02",
+    "kind": "picked_up",
+    "request": "SO-14",
+    "package": "S1",
+    "station": "D1",
+    "units": 18,
+    "at": "2026-12-03T10:05:00+08:00"
+  },
+  {
+    "receipt": "QA419",
+    "carrier": "CT-02",
+    "kind": "returned",
+    "request": "SO-14",
+    "package": "S1",
+    "station": "D1",
+    "units": 18,
+    "at": "2026-12-03T11:25:00+08:00"
+  }
+]

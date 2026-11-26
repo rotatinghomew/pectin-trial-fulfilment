@@ -1,0 +1,49 @@
+[
+  {
+    "id": "S1",
+    "fill": "PT71",
+    "grade": "P1",
+    "units": 18,
+    "divisible": false,
+    "valid_to": "2026-12-08"
+  },
+  {
+    "id": "S2",
+    "fill": "PT71",
+    "grade": "P1",
+    "units": 12,
+    "divisible": false,
+    "valid_to": "2026-12-08"
+  },
+  {
+    "id": "S3",
+    "fill": "PT72",
+    "grade": "P1",
+    "units": 8,
+    "divisible": true,
+    "valid_to": "2026-12-06"
+  },
+  {
+    "id": "S4",
+    "fill": "Y13",
+    "grade": "P2",
+    "units": 31,
+    "divisible": true,
+    "valid_to": "2026-12-14"
+  },
+  {
+    "id": "S5",
+    "fill": "Y14",
+    "grade": "P2",
+    "units": 18,
+    "divisible": false,
+    "valid_to": "2026-12-18",
+    "projected": true
+  },
+  {
+    "id": "BAD-2",
+    "package": "S2",
+    "kind": "damaged",
+    "at": "2026-12-03T10:40:00+08:00"
+  }
+]
